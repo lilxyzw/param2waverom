@@ -1,0 +1,10 @@
+[package]
+name = "param2waverom"
+version = "1.0.0"
+edition = "2021"
+description = "Build a 32 MiB wave ROM for the SD-80 / SD-90 from SD-20 MIDI File Converter param.dat"
+
+[dependencies]
+
+[profile.release]
+lto = true
